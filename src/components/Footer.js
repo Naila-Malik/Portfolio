@@ -1,6 +1,6 @@
 import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
-import { AiFillGithub, AiFillInstagram } from "react-icons/ai";
+import { AiFillGithub /* , AiFillInstagram */, AiOutlineMail } from "react-icons/ai";
 import { FaLinkedinIn } from "react-icons/fa";
 
 function Footer() {
@@ -39,6 +39,15 @@ function Footer() {
             </li>
             <li className="social-icons">
               <a
+                href="mailto:nailaamalik226@gmail.com"
+                style={{ color: "white" }}
+                aria-label="Email"
+              >
+                <AiOutlineMail />
+              </a>
+            </li>
+            {/* <li className="social-icons">
+              <a
                 href="https://www.instagram.com/naila.malik.9279/"
                 style={{ color: "white" }}
                 target="_blank"
@@ -46,7 +55,7 @@ function Footer() {
               >
                 <AiFillInstagram />
               </a>
-            </li>
+            </li> */}
           </ul>
         </Col>
       </Row>

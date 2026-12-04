@@ -15,7 +15,7 @@ export default function BlogsIndex() {
             My Recent <strong className="purple">Blogs </strong>
           </h1>
           <p style={{ color: "white" }}>
-            Here are a few blogs I've wrote recently.
+            Here are a few blogs I've written recently.
           </p>
           <Row style={{ justifyContent: "center", paddingBottom: "10px" }}>
             <Col md={4} className="project-card">

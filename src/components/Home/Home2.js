@@ -16,7 +16,7 @@ function Home2() {
               I’m a Software Engineer who loves transforming ideas into
               reliable, scalable products. Over time, I’ve explored several
               technologies and found my passion in building high-performance
-              systems and intuitive user experiences mobile apps.
+              systems and intuitive user experiences in mobile apps.
               <br />
               <br />
               I’m proficient in
@@ -33,7 +33,7 @@ function Home2() {
               <i>
                 <b className="purple">
                   {" "}
-                  Web Applications, Mobile Apps inculding AI, Real Time Chat and
+                  Web Applications, Mobile Apps including AI, Real Time Chat and
                   many more Solutions,{" "}
                 </b>
               </i>
@@ -41,10 +41,10 @@ function Home2() {
               <br />
               <br />
               Whenever possible, I love building projects with
-              <b className="purple"> Node.js </b> and modern frameworks like{" "}
+              <b className="purple"> React Native </b> and modern tools like{" "}
               <i>
                 <b className="purple">React.js</b> and{" "}
-                <b className="purple">Next.js</b>.
+                <b className="purple">Expo</b>.
               </i>
             </p>
           </Col>

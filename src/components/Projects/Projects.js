@@ -47,7 +47,7 @@ function Projects() {
             <ProjectCard
               imgPath={eiryWater}
               isBlog={false}
-              title="Eire Water"
+              title="Erie Water"
               description="Discover and order your favorite water products with ease! Browse the store’s available items, add multiple products to your cart, and checkout seamlessly. Stay updated with notifications for new arrivals and never miss out on your essentials."
               ghLink="https://github.com/Naila-Malik/Erie-customer-Mobile-App"
               // demoLink="https://editor.soumya-jit.tech/"

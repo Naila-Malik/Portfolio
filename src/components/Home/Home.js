@@ -4,7 +4,7 @@ import homeLogo from "../../Assets/home-main.png";
 import Particle from "../Particle";
 import Home2 from "./Home2";
 import Type from "./Type";
-import { AiFillGithub, AiFillInstagram } from "react-icons/ai";
+import { AiFillGithub /* , AiFillInstagram */, AiOutlineMail } from "react-icons/ai";
 import { FaLinkedinIn } from "react-icons/fa";
 
 function Home() {
@@ -52,6 +52,9 @@ function Home() {
             <p>
               Feel free to <span className="purple">connect </span>with me
             </p>
+            <p>
+              <span className="purple">Open to remote roles</span>
+            </p>
             <ul className="home-about-social-links">
               <li className="social-icons">
                 <a
@@ -75,6 +78,15 @@ function Home() {
               </li>
               <li className="social-icons">
                 <a
+                  href="mailto:nailaamalik226@gmail.com"
+                  className="icon-colour home-social-icons"
+                  aria-label="Email"
+                >
+                  <AiOutlineMail />
+                </a>
+              </li>
+              {/* <li className="social-icons">
+                <a
                   href="https://www.instagram.com/naila.malik.9279/"
                   target="_blank"
                   rel="noreferrer"
@@ -82,7 +94,7 @@ function Home() {
                 >
                   <AiFillInstagram />
                 </a>
-              </li>
+              </li> */}
             </ul>
           </Col>
         </Row>
